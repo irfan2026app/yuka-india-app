@@ -1,0 +1,4 @@
+node_modules/
+dist/
+pasword mongo db.txt
+.env

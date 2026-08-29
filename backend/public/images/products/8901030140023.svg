@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF2F2"/>
+      <stop offset="100%" stop-color="#FEE2E2"/>
+    </linearGradient>
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.16"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bgGrad)" rx="32"/>
+  <rect x="8" y="8" width="384" height="384" fill="none" stroke="#EF4444" stroke-width="2" stroke-opacity="0.25" rx="26"/>
+
+  <rect x="24" y="22" width="352" height="38" rx="14" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <rect x="30" y="28" width="6" height="26" rx="3" fill="#EF4444"/>
+  <text x="46" y="45" font-size="12" font-weight="900" fill="#0F172A" font-family="system-ui, -apple-system, sans-serif" letter-spacing="1.2">LIFEBUOY (HUL)</text>
+  
+  <rect x="254" y="29" width="112" height="24" rx="8" fill="#B91C1C"/>
+  <text x="310" y="45" font-size="8.5" font-weight="800" fill="#FFFFFF" text-anchor="middle" font-family="system-ui, sans-serif" letter-spacing="0.8">TOTAL 10 PROTECTION</text>
+
+  
+      <g filter="url(#dropShadow)">
+        <rect x="135" y="130" width="130" height="130" rx="24" fill="#B91C1C"/>
+        <rect x="135" y="170" width="130" height="50" fill="#EF4444"/>
+        <circle cx="200" cy="195" r="38" fill="#FFFFFF" stroke="#B91C1C" stroke-width="3"/>
+        <text x="200" y="209" font-size="38" text-anchor="middle">🧼</text>
+        <text x="200" y="156" font-size="11" font-weight="900" fill="#FFFFFF" text-anchor="middle" font-family="system-ui, sans-serif" letter-spacing="1.5">LIFEBUOY (HUL)</text>
+        <rect x="160" y="238" width="80" height="12" rx="4" fill="rgba(255,255,255,0.3)"/>
+        <text x="200" y="247" font-size="7" font-weight="800" fill="#FFFFFF" text-anchor="middle" font-family="monospace">100% AUTHENTIC</text>
+      </g>
+
+  <rect x="20" y="295" width="360" height="85" rx="20" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  
+  <text x="200" y="322" font-size="13.5" font-weight="800" fill="#0F172A" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Lifebuoy Total 10 Germ Pro...</text>
+  <text x="200" y="342" font-size="10" font-weight="600" fill="#EF4444" text-anchor="middle" font-family="system-ui, sans-serif">Personal Care / Soap • India 🇮🇳</text>
+  
+  <rect x="60" y="352" width="280" height="18" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="200" y="364.5" font-size="9" font-weight="700" fill="#64748B" text-anchor="middle" font-family="monospace" letter-spacing="1.5">EAN: 8901030140023</text>
+</svg>
